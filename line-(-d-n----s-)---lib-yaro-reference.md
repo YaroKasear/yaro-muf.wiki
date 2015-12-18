@@ -1,5 +1,5 @@
-d - Object to prefer line character settings from (Usually me @).
-n - Length of line in characters.
+d - Object to prefer line character settings from (Usually me @).  
+n - Length of line in characters.  
 s - Line generated.
 
 Creates a line of n characters in length, using lib-yaro's configuration framework to determine what character to use to construct the line.
