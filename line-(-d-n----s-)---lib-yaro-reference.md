@@ -1,0 +1,11 @@
+d - Object to prefer line character settings from (Usually me @).
+n - Length of line in characters.
+s - Line generated.
+
+Creates a line of n characters in length, using lib-yaro's configuration framework to determine what character to use to construct the line.
+
+EXAMPLE:
+
+`me @ 80 line`
+
+This will give you an 80-character line. You can use notify or tell or otell do show the line.
