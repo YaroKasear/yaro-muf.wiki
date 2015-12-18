@@ -9,4 +9,4 @@ Example:
 
 `"^SUCCESS_COLOR^Hello, world!" tell`
 
-This will cause lib-yaro to look up your SUCCESS_COLOR setting according to the [[configuration framework's|yaro-lib-config]] rules.
+This will cause lib-yaro to look up your SUCCESS_COLOR setting according to the [[configuration framework's|lib-yaro-config]] rules.
